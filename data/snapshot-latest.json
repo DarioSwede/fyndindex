@@ -1,13 +1,28 @@
 {
  "version": 1,
- "collectedAt": "2026-11-28T14:09:48.009Z",
+ "collectedAt": "2026-11-29T14:11:57.520Z",
  "markets": [
   "SE"
  ],
  "categories": [
   {
    "categoryId": "glas",
-   "supply": 2,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
+   "priceMedian": null,
+   "priceP10": null,
+   "priceP90": null,
+   "searchInterest": null,
+   "sources": [],
+   "heatDelta": null,
+   "priceDelta": null,
+   "supplyDelta": -1
+  },
+  {
+   "categoryId": "porslin",
+   "supply": 3,
    "heat": 0,
    "bidRate": 0,
    "weightedBidRate": 0,
@@ -18,38 +33,17 @@
    "sources": [
     {
      "source": "bukowskis",
-     "supply": 2,
+     "supply": 3,
      "withBids": 0
     }
    ],
    "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": -0.5
-  },
-  {
-   "categoryId": "porslin",
-   "supply": 29,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
-   "priceMedian": null,
-   "priceP10": null,
-   "priceP90": null,
-   "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 29,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": null,
-   "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -0.896551724137931
   },
   {
    "categoryId": "antik-design",
-   "supply": 18,
+   "supply": 7,
    "heat": 0,
    "bidRate": 0,
    "weightedBidRate": 0,
@@ -60,13 +54,13 @@
    "sources": [
     {
      "source": "bukowskis",
-     "supply": 18,
+     "supply": 7,
      "withBids": 0
     }
    ],
-   "heatDelta": null,
+   "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -0.6111111111111112
   },
   {
    "categoryId": "friluft",
@@ -160,18 +154,24 @@
   },
   {
    "categoryId": "smycken",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 10,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 10,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "parfym",
@@ -190,24 +190,18 @@
   },
   {
    "categoryId": "hem",
-   "supply": 7,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 7,
-     "withBids": 0
-    }
-   ],
+   "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -1
   },
   {
    "categoryId": "elektronik-foto",
@@ -397,7 +391,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44017
+   "ms": 44309
   },
   {
    "id": "myrorna",
@@ -405,52 +399,24 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1447
+   "ms": 1317
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 56,
+   "collected": 20,
    "failed": 0,
-   "ms": 2131
+   "ms": 2180
   }
  ],
  "searchSignals": {},
  "samples": {
-  "glas": [
-   {
-    "title": "per b sundberg vas glas orrefors limited edition for 100 ars jubileet 1998 signerad och daterad 1998",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1753653-per-b-sundberg-vas-glas-orrefors-limited-edition-for-100-ars-jubileet-1998-signerad-och-daterad-1998",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "orrefors"
-   },
-   {
-    "title": "simon gate vas sex gracer orrefors 1922",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1752211-simon-gate-vas-sex-gracer-orrefors-1922",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "orrefors"
-   }
-  ],
+  "glas": [],
   "porslin": [
    {
-    "title": "gunvor olin gronqvist tallrikar 15 st kosmos arabia finland",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1756300-gunvor-olin-gronqvist-tallrikar-15-st-kosmos-arabia-finland",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "arabia"
-   },
-   {
-    "title": "glasservis 59 delar sverige kosta odelberg junior 1900 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1753861-glasservis-59-delar-sverige-kosta-odelberg-junior-1900-tal",
+    "title": "tallrik sankt george ordens servis alexander iii s tid 1881 1894 kejserliga porslinsmanufakturen st petersburg",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1757541-tallrik-sankt-george-ordens-servis-alexander-iii-s-tid-1881-1894-kejserliga-porslinsmanufakturen-st-petersburg",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -458,8 +424,8 @@
     "brand": null
    },
    {
-    "title": "nanny still dricksglas 6 st samt kaj franck tallrikar 6 st",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1755654-nanny-still-dricksglas-6-st-samt-kaj-franck-tallrikar-6-st",
+    "title": "carl palm te och kaffeservis 4 delar silver s t petersburg 1840",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1735989-carl-palm-te-och-kaffeservis-4-delar-silver-s-t-petersburg-1840",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -467,91 +433,19 @@
     "brand": null
    },
    {
-    "title": "uppsatsskal porslin och parian eneret royal copenhagen 1800 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1755987-uppsatsskal-porslin-och-parian-eneret-royal-copenhagen-1800-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "royal copenhagen"
-   },
-   {
-    "title": "tallrikar 3 st porslin famille rose qingdynasti kina 1700 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1753585-tallrikar-3-st-porslin-famille-rose-qingdynasti-kina-1700-tal",
+    "title": "tallrik st andreas servisen kejserliga porslinsmanufakturen alexander ii s tid st petersburg 1855 1881",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1757536-tallrik-st-andreas-servisen-kejserliga-porslinsmanufakturen-alexander-ii-s-tid-st-petersburg-1855-1881",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
     "imageUrl": null,
     "brand": null
-   },
-   {
-    "title": "servis 133 dlr musselmalet hel och halv blonde royal copenhagen danmark porslin 1947 1965",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1752467-servis-133-dlr-musselmalet-hel-och-halv-blonde-royal-copenhagen-danmark-porslin-1947-1965",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "royal copenhagen"
-   },
-   {
-    "title": "terrin samt tallrikar 5 st fajans trol frankrike 1800 talets slut",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1755515-terrin-samt-tallrikar-5-st-fajans-trol-frankrike-1800-talets-slut",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "arje griegst terrin konkyle triton royal copenhagen danmark 1974 78",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1756372-arje-griegst-terrin-konkyle-triton-royal-copenhagen-danmark-1974-78",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "royal copenhagen"
-   },
-   {
-    "title": "mockakoppar med fat 12 st arabia 1900 talets senare halft",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1756271-mockakoppar-med-fat-12-st-arabia-1900-talets-senare-halft",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "arabia"
-   },
-   {
-    "title": "terrin med lock kompaniporslin qingdynastin qianlong 1736 95",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1751291-terrin-med-lock-kompaniporslin-qingdynastin-qianlong-1736-95",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "royal copenhagen serveringsfat porslin flora danica modell 3537 1974 78",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1754511-royal-copenhagen-serveringsfat-porslin-flora-danica-modell-3537-1974-78",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "royal copenhagen"
-   },
-   {
-    "title": "elsa engestrom och josef ekberg vaser 2 st stengods sgraffito gustavsberg 1916 och 1919",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1752029-elsa-engestrom-och-josef-ekberg-vaser-2-st-stengods-sgraffito-gustavsberg-1916-och-1919",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "gustavsberg"
    }
   ],
   "antik-design": [
    {
-    "title": "vico magistretti karmstolar 4 st vico duo fritz hansen danmark 1997",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1756301-vico-magistretti-karmstolar-4-st-vico-duo-fritz-hansen-danmark-1997",
+    "title": "veikko marttinen landskap med hus",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1750397-veikko-marttinen-landskap-med-hus",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -559,8 +453,8 @@
     "brand": null
    },
    {
-    "title": "bordslampa art deco 1900 talets forsta halft",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1751433-bordslampa-art-deco-1900-talets-forsta-halft",
+    "title": "pottskap 1700 talets slut sengustavianskt",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1754049-pottskap-1700-talets-slut-sengustavianskt",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -568,8 +462,8 @@
     "brand": null
    },
    {
-    "title": "matgrupp bord 6 stolar rokoko stil fred malmborgs mobleringsaffar halmstad 1940 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1756404-matgrupp-bord-6-stolar-rokoko-stil-fred-malmborgs-mobleringsaffar-halmstad-1940-tal",
+    "title": "tove jansson landskap",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1748081-tove-jansson-landskap",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -577,8 +471,8 @@
     "brand": null
    },
    {
-    "title": "otto muller taklampa sistrah pendel megaphos 1900 talets forsta halft",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1751410-otto-muller-taklampa-sistrah-pendel-megaphos-1900-talets-forsta-halft",
+    "title": "juho kyyhkynen forslandskap",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1756424-juho-kyyhkynen-forslandskap",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -586,8 +480,8 @@
     "brand": null
    },
    {
-    "title": "j t kalmar julius theodor kalmar taklampa modell tulipan osterrike 1960 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1754158-j-t-kalmar-julius-theodor-kalmar-taklampa-modell-tulipan-osterrike-1960-tal",
+    "title": "akseli gallen kallela sommarlandskap fran ruovesi",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1743121-akseli-gallen-kallela-sommarlandskap-fran-ruovesi",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -595,17 +489,8 @@
     "brand": null
    },
    {
-    "title": "kersti sandin lars bulow skap hommage a josef frank ed 118 120 karl andersson soner huskvarna 1985",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1753575-kersti-sandin-lars-bulow-skap-hommage-a-josef-frank-ed-118-120-karl-andersson-soner-huskvarna-1985",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "josef frank"
-   },
-   {
-    "title": "yngve ekstrom karmstolar 4 st bistro smaland 1900 talets andra halft",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1753303-yngve-ekstrom-karmstolar-4-st-bistro-smaland-1900-talets-andra-halft",
+    "title": "byra 1700 talets senare halft rokoko",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1758789-byra-1700-talets-senare-halft-rokoko",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -613,44 +498,8 @@
     "brand": null
    },
    {
-    "title": "paavo tynell taklampa modell 1260 5 taito 1930 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1753329-paavo-tynell-taklampa-modell-1260-5-taito-1930-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "ikea bord samt 8 stolar della 1900 talets andra halft",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1755883-ikea-bord-samt-8-stolar-della-1900-talets-andra-halft",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "j t kalmar julius theodor kalmar taklampa modell tulipan osterrike 1960 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1754155-j-t-kalmar-julius-theodor-kalmar-taklampa-modell-tulipan-osterrike-1960-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "josef frank ljusstakar ett par firma svenskt tenn 2017",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1754073-josef-frank-ljusstakar-ett-par-firma-svenskt-tenn-2017",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "svenskt tenn"
-   },
-   {
-    "title": "skap swedish grace 1930 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1753412-skap-swedish-grace-1930-tal",
+    "title": "fanny churberg angslandskap",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1740531-fanny-churberg-angslandskap",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -664,12 +513,10 @@
   "barnklader": [],
   "vaskor": [],
   "skor": [],
-  "smycken": [],
-  "parfym": [],
-  "hem": [
+  "smycken": [
    {
-    "title": "jonas bohlin matta asplund ca 203 x 150 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1751295-jonas-bohlin-matta-asplund-ca-203-x-150-cm",
+    "title": "clips brosch diamanter 18k vitguld hovjuvelerare friedlander berlin 1900 talets borjan",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1754812-clips-brosch-diamanter-18k-vitguld-hovjuvelerare-friedlander-berlin-1900-talets-borjan",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -677,8 +524,8 @@
     "brand": null
    },
    {
-    "title": "ingegerd silow gallerimatta rolakan signerad is ca 310 x 85 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1754643-ingegerd-silow-gallerimatta-rolakan-signerad-is-ca-310-x-85-cm",
+    "title": "armband gammal och rosenslipade diamanter 14k 56 guld st petersburg 1882 1899",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1743951-armband-gammal-och-rosenslipade-diamanter-14k-56-guld-st-petersburg-1882-1899",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -686,8 +533,8 @@
     "brand": null
    },
    {
-    "title": "ingegerd silow matta rollakan signerad is ca 200 x 138 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1751097-ingegerd-silow-matta-rollakan-signerad-is-ca-200-x-138-cm",
+    "title": "armband parlor diamanter platina a tillander helsingfors",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1738400-armband-parlor-diamanter-platina-a-tillander-helsingfors",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -695,8 +542,8 @@
     "brand": null
    },
    {
-    "title": "matta kirman yesd ca 290 x 210 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1752393-matta-kirman-yesd-ca-290-x-210-cm",
+    "title": "tiffany co halsband tiffany keys platina kuddslipad gul diamant briljantslipade diamanter",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1742836-tiffany-co-halsband-tiffany-keys-platina-kuddslipad-gul-diamant-briljantslipade-diamanter",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -704,8 +551,8 @@
     "brand": null
    },
    {
-    "title": "gallerimatta rolakan ca 455 x 86 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1754642-gallerimatta-rolakan-ca-455-x-86-cm",
+    "title": "smyckesset 3 delar brosch hange och orhangen parlor 14k guld tillander helsingfors 1968",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1741194-smyckesset-3-delar-brosch-hange-och-orhangen-parlor-14k-guld-tillander-helsingfors-1968",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -713,8 +560,8 @@
     "brand": null
    },
    {
-    "title": "matta slatvavd 1900 talets mitt ca 230 x 155 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1751098-matta-slatvavd-1900-talets-mitt-ca-230-x-155-cm",
+    "title": "armband flatat av 18k guldtrad italien",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1723313-armband-flatat-av-18k-guldtrad-italien",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -722,21 +569,50 @@
     "brand": null
    },
    {
-    "title": "skultuna ljuskrona 2002",
-    "url": "https://www.bukowskis.com/sv/auctions/E1419/lots/1752611-skultuna-ljuskrona-2002",
+    "title": "cartier armband 8 de cartier briljantslipade diamanter 18k vitguld 2001",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1741577-cartier-armband-8-de-cartier-briljantslipade-diamanter-18k-vitguld-2001",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
     "imageUrl": null,
-    "brand": "skultuna"
+    "brand": null
+   },
+   {
+    "title": "cartier brosch fyrklover gron emalj rosenslipade diamanter 18k guld frankrike",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1757514-cartier-brosch-fyrklover-gron-emalj-rosenslipade-diamanter-18k-guld-frankrike",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "armband 18k guld emalj italien",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1738409-armband-18k-guld-emalj-italien",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "armband briljantslipade diamanter 18k vitguld timanttikoru helsingfors 1967",
+    "url": "https://www.bukowskis.com/sv/auctions/F744/lots/1757515-armband-briljantslipade-diamanter-18k-vitguld-timanttikoru-helsingfors-1967",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
    }
   ],
+  "parfym": [],
+  "hem": [],
   "elektronik-foto": [],
   "samlarobjekt": [],
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 56,
-  "categories": 4
+  "observations": 20,
+  "categories": 3
  }
 }
