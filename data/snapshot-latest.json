@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collectedAt": "2026-11-30T16:52:12.853Z",
+ "collectedAt": "2026-12-01T23:48:32.811Z",
  "markets": [
   "SE"
  ],
@@ -33,7 +33,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "antik-design",
@@ -48,7 +48,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "friluft",
@@ -153,49 +153,37 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "parfym",
-   "supply": 1,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 1,
-     "withBids": 0
-    }
-   ],
+   "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -1
   },
   {
    "categoryId": "hem",
-   "supply": 1,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 1,
-     "withBids": 0
-    }
-   ],
+   "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -1
   },
   {
    "categoryId": "elektronik-foto",
@@ -393,15 +381,15 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1458
+   "ms": 1436
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 2,
+   "collected": 0,
    "failed": 0,
-   "ms": 1958
+   "ms": 1744
   }
  ],
  "searchSignals": {},
@@ -416,34 +404,14 @@
   "vaskor": [],
   "skor": [],
   "smycken": [],
-  "parfym": [
-   {
-    "title": "zevs liquidated chanel",
-    "url": "https://www.bukowskis.com/sv/auctions/F891/lots/1742498-zevs-liquidated-chanel",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "chanel"
-   }
-  ],
-  "hem": [
-   {
-    "title": "roberto matta hecatombe de toros 5 farglitografier",
-    "url": "https://www.bukowskis.com/sv/auctions/F891/lots/1754610-roberto-matta-hecatombe-de-toros-5-farglitografier",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   }
-  ],
+  "parfym": [],
+  "hem": [],
   "elektronik-foto": [],
   "samlarobjekt": [],
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 2,
-  "categories": 2
+  "observations": 0,
+  "categories": 0
  }
 }
