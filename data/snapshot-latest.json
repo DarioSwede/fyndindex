@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collectedAt": "2026-12-01T23:48:32.811Z",
+ "collectedAt": "2026-12-03T04:57:00.243Z",
  "markets": [
   "SE"
  ],
@@ -168,7 +168,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "hem",
@@ -183,7 +183,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "elektronik-foto",
@@ -373,7 +373,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44067
+   "ms": 44127
   },
   {
    "id": "myrorna",
@@ -381,7 +381,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1436
+   "ms": 1480
   },
   {
    "id": "bukowskis",
@@ -389,7 +389,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1744
+   "ms": 846
   }
  ],
  "searchSignals": {},
