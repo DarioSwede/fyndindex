@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collectedAt": "2026-12-03T04:57:00.243Z",
+ "collectedAt": "2026-12-04T05:55:19.454Z",
  "markets": [
   "SE"
  ],
@@ -373,7 +373,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44127
+   "ms": 43995
   },
   {
    "id": "myrorna",
@@ -381,7 +381,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1480
+   "ms": 1333
   },
   {
    "id": "bukowskis",
@@ -389,7 +389,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 846
+   "ms": 608
   }
  ],
  "searchSignals": {},
