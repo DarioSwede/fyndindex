@@ -1,51 +1,69 @@
 {
  "version": 1,
- "collectedAt": "2026-12-04T05:55:19.454Z",
+ "collectedAt": "2026-12-05T14:18:34.596Z",
  "markets": [
   "SE"
  ],
  "categories": [
   {
    "categoryId": "glas",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 7,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 7,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
   },
   {
    "categoryId": "porslin",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 16,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 16,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
   },
   {
    "categoryId": "antik-design",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 39,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 39,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -172,15 +190,21 @@
   },
   {
    "categoryId": "hem",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 1,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 1,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -202,15 +226,21 @@
   },
   {
    "categoryId": "samlarobjekt",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 3,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 3,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -373,7 +403,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 43995
+   "ms": 43990
   },
   {
    "id": "myrorna",
@@ -381,22 +411,304 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1333
+   "ms": 1354
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 0,
+   "collected": 66,
    "failed": 0,
-   "ms": 608
+   "ms": 2057
   }
  ],
  "searchSignals": {},
  "samples": {
-  "glas": [],
-  "porslin": [],
-  "antik-design": [],
+  "glas": [
+   {
+    "title": "tapio wirkkala skalar 3 st iittala",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760494-tapio-wirkkala-skalar-3-st-iittala",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   },
+   {
+    "title": "tapio wirkkala skalar 3 st kantarelli iittala",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760491-tapio-wirkkala-skalar-3-st-kantarelli-iittala",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   },
+   {
+    "title": "carl fagerlund bordslampa orrefors 1900 talets andra halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1758095-carl-fagerlund-bordslampa-orrefors-1900-talets-andra-halft",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "orrefors"
+   },
+   {
+    "title": "tapio wirkkala vas sulka fjader iittala finland",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1756895-tapio-wirkkala-vas-sulka-fjader-iittala-finland",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   },
+   {
+    "title": "kaj franck karaff kukkopullo tuppflaska nuutajarvi notsjo finland",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1756897-kaj-franck-karaff-kukkopullo-tuppflaska-nuutajarvi-notsjo-finland",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "tapio wirkkala fat sulka fjader iittala finland",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1756887-tapio-wirkkala-fat-sulka-fjader-iittala-finland",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   },
+   {
+    "title": "alvar aalto vas modell 0551 iittala finland 1990",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1751359-alvar-aalto-vas-modell-0551-iittala-finland-1990",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   }
+  ],
+  "porslin": [
+   {
+    "title": "stig lindberg vas veckla gustavsberg",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1761144-stig-lindberg-vas-veckla-gustavsberg",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "wilhelm kage vas surrea stengods gustavsbergs studio",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1759426-wilhelm-kage-vas-surrea-stengods-gustavsbergs-studio",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "berndt friberg vas stengods gustavsbergs studio 1965",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1759382-berndt-friberg-vas-stengods-gustavsbergs-studio-1965",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "wilhelm kage skal farsta stengods gustavsberg 1933",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1758291-wilhelm-kage-skal-farsta-stengods-gustavsberg-1933",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "lisa larson skulptur stengods lejon maxi gustavsberg",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1761061-lisa-larson-skulptur-stengods-lejon-maxi-gustavsberg",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "carl harry stalhane unik vas stengods rorstrand 1946",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760601-carl-harry-stalhane-unik-vas-stengods-rorstrand-1946",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "carl harry stalhane vas stengods rorstrand 1957 unik",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1737115-carl-harry-stalhane-vas-stengods-rorstrand-1957-unik",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "stig lindberg vas stengods gustavsberg studio 1964",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1752836-stig-lindberg-vas-stengods-gustavsberg-studio-1964",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "stig lindberg matta rollakan ca 170 x 110 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1721310-stig-lindberg-matta-rollakan-ca-170-x-110-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "stig lindberg"
+   },
+   {
+    "title": "stig lindberg bestick 36 delar kjellberg successors 1960 70 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1715842-stig-lindberg-bestick-36-delar-kjellberg-successors-1960-70-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "stig lindberg"
+   },
+   {
+    "title": "stig lindberg vattenkannor 3 st fontana gustavsberg 1967 72",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1752280-stig-lindberg-vattenkannor-3-st-fontana-gustavsberg-1967-72",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "birger kaipiainen vaggrelief flintgods arabia finland 1944",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1752278-birger-kaipiainen-vaggrelief-flintgods-arabia-finland-1944",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "arabia"
+   }
+  ],
+  "antik-design": [
+   {
+    "title": "charles ray eames karmstol kontorsstol ea108 vitra",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1761087-charles-ray-eames-karmstol-kontorsstol-ea108-vitra",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "niels otto moller stolar 6 st modell nr 71 j l mollers mobelfabrik danmark 1950 60 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1761432-niels-otto-moller-stolar-6-st-modell-nr-71-j-l-mollers-mobelfabrik-danmark-1950-60-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "arne jacobsen fatolj oksen ox chair fritz hansen 2019",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760326-arne-jacobsen-fatolj-oksen-ox-chair-fritz-hansen-2019",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "eero aarnio karmstolar 4 st cognac artekno for asko oy finland 1969",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1757777-eero-aarnio-karmstolar-4-st-cognac-artekno-for-asko-oy-finland-1969",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "artek"
+   },
+   {
+    "title": "arne jacobsen skrivbordsstol sjuan fritz hansen danmark 1950 60 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1758733-arne-jacobsen-skrivbordsstol-sjuan-fritz-hansen-danmark-1950-60-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "hans j wegner karmstolar ett par ch 44 carl hansen son danmark 1900 talet andra halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760159-hans-j-wegner-karmstolar-ett-par-ch-44-carl-hansen-son-danmark-1900-talet-andra-halft",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "jacques hitier fatolj nacelle 1950 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760255-jacques-hitier-fatolj-nacelle-1950-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "verner panton stolar 8 st panton chair classic vitra",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760615-verner-panton-stolar-8-st-panton-chair-classic-vitra",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "arne jacobsen taklampor vagglampor ett par aj eklipta louis poulsen danmark",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760937-arne-jacobsen-taklampor-vagglampor-ett-par-aj-eklipta-louis-poulsen-danmark",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "louis poulsen"
+   },
+   {
+    "title": "stolar 6 st soderheim norge 1960 70 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760692-stolar-6-st-soderheim-norge-1960-70-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "bruno mathsson stolar 6 st kerstin 1900 talets slut",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1760342-bruno-mathsson-stolar-6-st-kerstin-1900-talets-slut",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "bruno mathsson"
+   },
+   {
+    "title": "soffbord 1900 tales andra halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1754220-soffbord-1900-tales-andra-halft",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   }
+  ],
   "friluft": [],
   "damklader": [],
   "herrklader": [],
@@ -405,13 +717,51 @@
   "skor": [],
   "smycken": [],
   "parfym": [],
-  "hem": [],
+  "hem": [
+   {
+    "title": "erik lundberg matta rollakan skogsstjarnan vavaregarden eringsboda signerad ca 205 x 140 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1750062-erik-lundberg-matta-rollakan-skogsstjarnan-vavaregarden-eringsboda-signerad-ca-205-x-140-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   }
+  ],
   "elektronik-foto": [],
-  "samlarobjekt": [],
+  "samlarobjekt": [
+   {
+    "title": "vico magistretti bordslampa telegono artemide 1970 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1749786-vico-magistretti-bordslampa-telegono-artemide-1970-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "lego"
+   },
+   {
+    "title": "vico magistretti bordslampor telegono artemide italien 1970 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1749797-vico-magistretti-bordslampor-telegono-artemide-italien-1970-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "lego"
+   },
+   {
+    "title": "vico magistretti bordslampor telegono artemide italien 1970 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1366/lots/1749796-vico-magistretti-bordslampor-telegono-artemide-italien-1970-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "lego"
+   }
+  ],
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 0,
-  "categories": 0
+  "observations": 66,
+  "categories": 5
  }
 }
