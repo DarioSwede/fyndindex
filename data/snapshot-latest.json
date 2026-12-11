@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collectedAt": "2026-12-10T20:49:49.509Z",
+ "collectedAt": "2026-12-11T21:56:00.948Z",
  "markets": [
   "SE"
  ],
@@ -18,7 +18,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "porslin",
@@ -33,7 +33,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "antik-design",
@@ -373,7 +373,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44059
+   "ms": 44110
   },
   {
    "id": "myrorna",
@@ -389,7 +389,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1919
+   "ms": 1873
   }
  ],
  "searchSignals": {},
