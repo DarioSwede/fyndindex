@@ -1,21 +1,27 @@
 {
  "version": 1,
- "collectedAt": "2026-12-13T19:53:51.896Z",
+ "collectedAt": "2026-12-14T22:29:02.276Z",
  "markets": [
   "SE"
  ],
  "categories": [
   {
    "categoryId": "glas",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 1,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 1,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -37,15 +43,21 @@
   },
   {
    "categoryId": "antik-design",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 26,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 26,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -373,7 +385,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44115
+   "ms": 44032
   },
   {
    "id": "myrorna",
@@ -381,22 +393,141 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1321
+   "ms": 1399
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 0,
+   "collected": 27,
    "failed": 0,
-   "ms": 1810
+   "ms": 1837
   }
  ],
  "searchSignals": {},
  "samples": {
-  "glas": [],
+  "glas": [
+   {
+    "title": "orrefors taklampa swedish modern 1940 50 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1756398-orrefors-taklampa-swedish-modern-1940-50-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "orrefors"
+   }
+  ],
   "porslin": [],
-  "antik-design": [],
+  "antik-design": [
+   {
+    "title": "erik tidstrand eller bertil brisborg bordslampa modell 30246 nordiska kompaniet 1940 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1760662-erik-tidstrand-eller-bertil-brisborg-bordslampa-modell-30246-nordiska-kompaniet-1940-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "bertil brisborg golvlampa modell 31644 nordiska kompaniet 1940 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1762794-bertil-brisborg-golvlampa-modell-31644-nordiska-kompaniet-1940-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "einar backstroms metallvarufabrik taklampa malmo 1940 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1744849-einar-backstroms-metallvarufabrik-taklampa-malmo-1940-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "hans bergstrom bordslampa modell a 6115 asea 1940 50 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1750913-hans-bergstrom-bordslampa-modell-a-6115-asea-1940-50-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "hans bergstrom taklampa modell c 1131 atelje lyktan ahus 1950 60 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1758211-hans-bergstrom-taklampa-modell-c-1131-atelje-lyktan-ahus-1950-60-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "harald notini bordslampa modell 15071 arvid bohlmarks lampfabrik stockholm 1930 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1762461-harald-notini-bordslampa-modell-15071-arvid-bohlmarks-lampfabrik-stockholm-1930-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "harald notini bordslampa modell 15528 arvid bohlmarks lampfabrik stockholm 1950 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1751032-harald-notini-bordslampa-modell-15528-arvid-bohlmarks-lampfabrik-stockholm-1950-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "ulla gunnar eklof tillskrivna bordslampa corona belysningskultur stockholm 1930 40 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1751025-ulla-gunnar-eklof-tillskrivna-bordslampa-corona-belysningskultur-stockholm-1930-40-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "cebe chr bergh co taklampa modell 76870 1 svalov 1930 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1755821-cebe-chr-bergh-co-taklampa-modell-76870-1-svalov-1930-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "harald notini taklampa modell 6401 arvid bohlmarks lampfabrik stockholm 1920 30 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1743015-harald-notini-taklampa-modell-6401-arvid-bohlmarks-lampfabrik-stockholm-1920-30-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "harald notini taklampa modell 6583 arvid bohlmarks lampfabrik stockholm 1930 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1757767-harald-notini-taklampa-modell-6583-arvid-bohlmarks-lampfabrik-stockholm-1930-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "flygsfors glasbruk taklampa 1930 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1762624-flygsfors-glasbruk-taklampa-1930-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   }
+  ],
   "friluft": [],
   "damklader": [],
   "herrklader": [],
@@ -411,7 +542,7 @@
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 0,
-  "categories": 0
+  "observations": 27,
+  "categories": 2
  }
 }
