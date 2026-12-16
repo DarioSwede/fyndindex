@@ -1,13 +1,13 @@
 {
  "version": 1,
- "collectedAt": "2026-12-14T22:29:02.276Z",
+ "collectedAt": "2026-12-16T01:06:59.039Z",
  "markets": [
   "SE"
  ],
  "categories": [
   {
    "categoryId": "glas",
-   "supply": 1,
+   "supply": 5,
    "heat": 0,
    "bidRate": 0,
    "weightedBidRate": 0,
@@ -18,7 +18,28 @@
    "sources": [
     {
      "source": "bukowskis",
-     "supply": 1,
+     "supply": 5,
+     "withBids": 0
+    }
+   ],
+   "heatDelta": 0,
+   "priceDelta": null,
+   "supplyDelta": 4
+  },
+  {
+   "categoryId": "porslin",
+   "supply": 42,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
+   "priceMedian": null,
+   "priceP10": null,
+   "priceP90": null,
+   "searchInterest": null,
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 42,
      "withBids": 0
     }
    ],
@@ -27,7 +48,7 @@
    "supplyDelta": null
   },
   {
-   "categoryId": "porslin",
+   "categoryId": "antik-design",
    "supply": 0,
    "heat": null,
    "bidRate": null,
@@ -39,28 +60,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": null
-  },
-  {
-   "categoryId": "antik-design",
-   "supply": 26,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
-   "priceMedian": null,
-   "priceP10": null,
-   "priceP90": null,
-   "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 26,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": null,
-   "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -1
   },
   {
    "categoryId": "friluft",
@@ -385,7 +385,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44032
+   "ms": 43949
   },
   {
    "id": "myrorna",
@@ -393,35 +393,41 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1399
+   "ms": 1376
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 27,
+   "collected": 47,
    "failed": 0,
-   "ms": 1837
+   "ms": 2092
   }
  ],
  "searchSignals": {},
  "samples": {
   "glas": [
    {
-    "title": "orrefors taklampa swedish modern 1940 50 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1756398-orrefors-taklampa-swedish-modern-1940-50-tal",
+    "title": "nils landberg vinkylare orrefors",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762409-nils-landberg-vinkylare-orrefors",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
     "imageUrl": null,
     "brand": "orrefors"
-   }
-  ],
-  "porslin": [],
-  "antik-design": [
+   },
    {
-    "title": "erik tidstrand eller bertil brisborg bordslampa modell 30246 nordiska kompaniet 1940 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1760662-erik-tidstrand-eller-bertil-brisborg-bordslampa-modell-30246-nordiska-kompaniet-1940-tal",
+    "title": "timo sarpaneva ljusstakar festivo 6 st iittala finland",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1761583-timo-sarpaneva-ljusstakar-festivo-6-st-iittala-finland",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   },
+   {
+    "title": "serveringsstall med rechaud och tre glasskalar samt karott med glasinsats usa ca 1970 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762290-serveringsstall-med-rechaud-och-tre-glasskalar-samt-karott-med-glasinsats-usa-ca-1970-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -429,98 +435,17 @@
     "brand": null
    },
    {
-    "title": "bertil brisborg golvlampa modell 31644 nordiska kompaniet 1940 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1762794-bertil-brisborg-golvlampa-modell-31644-nordiska-kompaniet-1940-tal",
+    "title": "gunnar cyren glas 4 4 st samt karaff nobel orrefors",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1760453-gunnar-cyren-glas-4-4-st-samt-karaff-nobel-orrefors",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
     "imageUrl": null,
-    "brand": null
+    "brand": "orrefors"
    },
    {
-    "title": "einar backstroms metallvarufabrik taklampa malmo 1940 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1744849-einar-backstroms-metallvarufabrik-taklampa-malmo-1940-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "hans bergstrom bordslampa modell a 6115 asea 1940 50 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1750913-hans-bergstrom-bordslampa-modell-a-6115-asea-1940-50-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "hans bergstrom taklampa modell c 1131 atelje lyktan ahus 1950 60 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1758211-hans-bergstrom-taklampa-modell-c-1131-atelje-lyktan-ahus-1950-60-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "harald notini bordslampa modell 15071 arvid bohlmarks lampfabrik stockholm 1930 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1762461-harald-notini-bordslampa-modell-15071-arvid-bohlmarks-lampfabrik-stockholm-1930-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "harald notini bordslampa modell 15528 arvid bohlmarks lampfabrik stockholm 1950 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1751032-harald-notini-bordslampa-modell-15528-arvid-bohlmarks-lampfabrik-stockholm-1950-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "ulla gunnar eklof tillskrivna bordslampa corona belysningskultur stockholm 1930 40 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1751025-ulla-gunnar-eklof-tillskrivna-bordslampa-corona-belysningskultur-stockholm-1930-40-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "cebe chr bergh co taklampa modell 76870 1 svalov 1930 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1755821-cebe-chr-bergh-co-taklampa-modell-76870-1-svalov-1930-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "harald notini taklampa modell 6401 arvid bohlmarks lampfabrik stockholm 1920 30 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1743015-harald-notini-taklampa-modell-6401-arvid-bohlmarks-lampfabrik-stockholm-1920-30-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "harald notini taklampa modell 6583 arvid bohlmarks lampfabrik stockholm 1930 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1757767-harald-notini-taklampa-modell-6583-arvid-bohlmarks-lampfabrik-stockholm-1930-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "flygsfors glasbruk taklampa 1930 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1367/lots/1762624-flygsfors-glasbruk-taklampa-1930-tal",
+    "title": "edvin ollers pokalvas glas elme glasbruk 1920 30 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1760793-edvin-ollers-pokalvas-glas-elme-glasbruk-1920-30-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -528,6 +453,117 @@
     "brand": null
    }
   ],
+  "porslin": [
+   {
+    "title": "royal copenhagen 11 koppar med fat porslin helblond danmark 1900 talets andra halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762016-royal-copenhagen-11-koppar-med-fat-porslin-helblond-danmark-1900-talets-andra-halft",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "royal copenhagen buljongkoppar 8 st med lock och fat porslin musselmalet halvblond danmark 1900 talets andra del",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1761609-royal-copenhagen-buljongkoppar-8-st-med-lock-och-fat-porslin-musselmalet-halvblond-danmark-1900-talets-andra-del",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "royal copenhagen serveringsfat tva stycken samt serveringsskal och sasskal porslin musselmalet helblond forgylld 1900 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762406-royal-copenhagen-serveringsfat-tva-stycken-samt-serveringsskal-och-sasskal-porslin-musselmalet-helblond-forgylld-1900-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "royal copenhagen tekanna porslin musselmalet helblond danmark 1900 talets andra halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762015-royal-copenhagen-tekanna-porslin-musselmalet-helblond-danmark-1900-talets-andra-halft",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "royal copenhagen servisdelar 12 st porslin musselmalet helblond danmark 1900 talets andra halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762010-royal-copenhagen-servisdelar-12-st-porslin-musselmalet-helblond-danmark-1900-talets-andra-halft",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "servisdelar 22 st fish johnson bros england",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1761497-servisdelar-22-st-fish-johnson-bros-england",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "royal copenhagen tva vaser bricka samt atta smorfat musselmalet helblond forgylld 1900 talets senare del",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762401-royal-copenhagen-tva-vaser-bricka-samt-atta-smorfat-musselmalet-helblond-forgylld-1900-talets-senare-del",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "tallrikar 18 st silver gab stockholm 1948 1967",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762670-tallrikar-18-st-silver-gab-stockholm-1948-1967",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "royal copenhagen servisdelar 7 st porslin musselmalet helblond danmark 1900 talets andra halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762014-royal-copenhagen-servisdelar-7-st-porslin-musselmalet-helblond-danmark-1900-talets-andra-halft",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "royal copenhagen assietter 12 stycken porslin musselmalet helblond forgylld 1900 talets senare del",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762333-royal-copenhagen-assietter-12-stycken-porslin-musselmalet-helblond-forgylld-1900-talets-senare-del",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "royal copenhagen kaffekanna samt sockerskal och graddkanna porslin musselmalet helblond forgylld 1900 talets senare del",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762397-royal-copenhagen-kaffekanna-samt-sockerskal-och-graddkanna-porslin-musselmalet-helblond-forgylld-1900-talets-senare-del",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "royal copenhagen"
+   },
+   {
+    "title": "kaffeservis 3 delar silver hopeatehdas oy helsingfors finland 1938",
+    "url": "https://www.bukowskis.com/sv/auctions/E1470/lots/1762211-kaffeservis-3-delar-silver-hopeatehdas-oy-helsingfors-finland-1938",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   }
+  ],
+  "antik-design": [],
   "friluft": [],
   "damklader": [],
   "herrklader": [],
@@ -542,7 +578,7 @@
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 27,
+  "observations": 47,
   "categories": 2
  }
 }
