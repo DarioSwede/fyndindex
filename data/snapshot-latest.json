@@ -1,30 +1,24 @@
 {
  "version": 1,
- "collectedAt": "2026-12-18T11:16:03.340Z",
+ "collectedAt": "2026-12-19T10:44:40.046Z",
  "markets": [
   "SE"
  ],
  "categories": [
   {
    "categoryId": "glas",
-   "supply": 1,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 1,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": 0,
+   "sources": [],
+   "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -0.8
+   "supplyDelta": -1
   },
   {
    "categoryId": "porslin",
@@ -39,7 +33,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "antik-design",
@@ -148,15 +142,21 @@
   },
   {
    "categoryId": "smycken",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 66,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 66,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -379,7 +379,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44005
+   "ms": 44148
   },
   {
    "id": "myrorna",
@@ -387,30 +387,20 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1339
+   "ms": 1335
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 1,
+   "collected": 66,
    "failed": 0,
-   "ms": 1856
+   "ms": 2131
   }
  ],
  "searchSignals": {},
  "samples": {
-  "glas": [
-   {
-    "title": "marie louise ekman ett agg monument ett vinglas och en olle baertling malning",
-    "url": "https://www.bukowskis.com/sv/auctions/F920/lots/1762703-marie-louise-ekman-ett-agg-monument-ett-vinglas-och-en-olle-baertling-malning",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   }
-  ],
+  "glas": [],
   "porslin": [],
   "antik-design": [],
   "friluft": [],
@@ -419,7 +409,116 @@
   "barnklader": [],
   "vaskor": [],
   "skor": [],
-  "smycken": [],
+  "smycken": [
+   {
+    "title": "seiko age of discovery world timer armbandsur 39 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757499-seiko-age-of-discovery-world-timer-armbandsur-39-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "seiko"
+   },
+   {
+    "title": "breitling chronomat kronograf armbandsur 40 5 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1751926-breitling-chronomat-kronograf-armbandsur-40-5-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "vacheron constantin geneve fickur 54 mm savonett",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762807-vacheron-constantin-geneve-fickur-54-mm-savonett",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "breitling bentley barnato 42 armbandsur kronograf 42 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1764042-breitling-bentley-barnato-42-armbandsur-kronograf-42-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "fickur savonett kedja i double 14k guld 52 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757598-fickur-savonett-kedja-i-double-14k-guld-52-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "cartier santos ronde armbandsur 25 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757875-cartier-santos-ronde-armbandsur-25-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "avakian tzarina armbandsur 15 x 16 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1741579-avakian-tzarina-armbandsur-15-x-16-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "movado armbandsur 28 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1717671-movado-armbandsur-28-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "omega flightmaster kronograf armbandsur 43 x 52 5 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757376-omega-flightmaster-kronograf-armbandsur-43-x-52-5-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "omega"
+   },
+   {
+    "title": "breitling chronomat kronograf armbandsur 39 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1702314-breitling-chronomat-kronograf-armbandsur-39-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "must de cartier tank armbandsur 23 x 23 30 5 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762554-must-de-cartier-tank-armbandsur-23-x-23-30-5-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "universal geneve polerouter tiffany co armbandsur 35 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1763963-universal-geneve-polerouter-tiffany-co-armbandsur-35-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   }
+  ],
   "parfym": [],
   "hem": [],
   "elektronik-foto": [],
@@ -427,7 +526,7 @@
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 1,
+  "observations": 66,
   "categories": 1
  }
 }
