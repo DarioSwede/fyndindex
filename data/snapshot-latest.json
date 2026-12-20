@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collectedAt": "2026-12-19T10:44:40.046Z",
+ "collectedAt": "2026-12-20T10:47:33.016Z",
  "markets": [
   "SE"
  ],
@@ -18,7 +18,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "porslin",
@@ -142,7 +142,7 @@
   },
   {
    "categoryId": "smycken",
-   "supply": 66,
+   "supply": 64,
    "heat": 0,
    "bidRate": 0,
    "weightedBidRate": 0,
@@ -153,13 +153,13 @@
    "sources": [
     {
      "source": "bukowskis",
-     "supply": 66,
+     "supply": 64,
      "withBids": 0
     }
    ],
-   "heatDelta": null,
+   "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -0.030303030303030304
   },
   {
    "categoryId": "parfym",
@@ -379,7 +379,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44148
+   "ms": 44107
   },
   {
    "id": "myrorna",
@@ -387,15 +387,15 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1335
+   "ms": 1470
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 66,
+   "collected": 64,
    "failed": 0,
-   "ms": 2131
+   "ms": 2206
   }
  ],
  "searchSignals": {},
@@ -492,15 +492,6 @@
     "brand": "omega"
    },
    {
-    "title": "breitling chronomat kronograf armbandsur 39 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1702314-breitling-chronomat-kronograf-armbandsur-39-mm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
     "title": "must de cartier tank armbandsur 23 x 23 30 5 mm",
     "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762554-must-de-cartier-tank-armbandsur-23-x-23-30-5-mm",
     "priceSek": null,
@@ -517,6 +508,15 @@
     "source": "bukowskis",
     "imageUrl": null,
     "brand": null
+   },
+   {
+    "title": "oris floating chapter ring armbandsur 30 5 38 5 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1761769-oris-floating-chapter-ring-armbandsur-30-5-38-5-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
    }
   ],
   "parfym": [],
@@ -526,7 +526,7 @@
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 66,
+  "observations": 64,
   "categories": 1
  }
 }
