@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collectedAt": "2026-12-21T12:56:22.523Z",
+ "collectedAt": "2026-12-22T12:38:49.262Z",
  "markets": [
   "SE"
  ],
@@ -22,30 +22,42 @@
   },
   {
    "categoryId": "porslin",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 14,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 14,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
   },
   {
    "categoryId": "antik-design",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 4,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 4,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -142,24 +154,18 @@
   },
   {
    "categoryId": "smycken",
-   "supply": 64,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 64,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": 0,
+   "sources": [],
+   "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": 0
+   "supplyDelta": -1
   },
   {
    "categoryId": "parfym",
@@ -178,15 +184,21 @@
   },
   {
    "categoryId": "hem",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 7,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 7,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -379,7 +391,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44167
+   "ms": 44064
   },
   {
    "id": "myrorna",
@@ -387,41 +399,24 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1290
+   "ms": 1355
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 64,
+   "collected": 25,
    "failed": 0,
-   "ms": 2061
+   "ms": 2085
   }
  ],
  "searchSignals": {},
  "samples": {
   "glas": [],
-  "porslin": [],
-  "antik-design": [],
-  "friluft": [],
-  "damklader": [],
-  "herrklader": [],
-  "barnklader": [],
-  "vaskor": [],
-  "skor": [],
-  "smycken": [
+  "porslin": [
    {
-    "title": "seiko age of discovery world timer armbandsur 39 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757499-seiko-age-of-discovery-world-timer-armbandsur-39-mm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "seiko"
-   },
-   {
-    "title": "breitling chronomat kronograf armbandsur 40 5 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1751926-breitling-chronomat-kronograf-armbandsur-40-5-mm",
+    "title": "kaffeservis silver 3 delar tarachund parsram bombay indien 1900 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1752299-kaffeservis-silver-3-delar-tarachund-parsram-bombay-indien-1900-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -429,8 +424,8 @@
     "brand": null
    },
    {
-    "title": "vacheron constantin geneve fickur 54 mm savonett",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762807-vacheron-constantin-geneve-fickur-54-mm-savonett",
+    "title": "rokelsekar stengods s k sang de boeuf sen qingdynasti 1900 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1736613-rokelsekar-stengods-s-k-sang-de-boeuf-sen-qingdynasti-1900-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -438,8 +433,8 @@
     "brand": null
    },
    {
-    "title": "breitling bentley barnato 42 armbandsur kronograf 42 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1764042-breitling-bentley-barnato-42-armbandsur-kronograf-42-mm",
+    "title": "varmetallrik porslin qingdynastin jiaqing 1796 1820",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711696-varmetallrik-porslin-qingdynastin-jiaqing-1796-1820",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -447,8 +442,8 @@
     "brand": null
    },
    {
-    "title": "fickur savonett kedja i double 14k guld 52 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757598-fickur-savonett-kedja-i-double-14k-guld-52-mm",
+    "title": "vametallrik porslin qingdynastin jaiqing 1796 1820",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711692-vametallrik-porslin-qingdynastin-jaiqing-1796-1820",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -456,8 +451,8 @@
     "brand": null
    },
    {
-    "title": "cartier santos ronde armbandsur 25 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757875-cartier-santos-ronde-armbandsur-25-mm",
+    "title": "varmetallrik kanton kina 1800 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1723073-varmetallrik-kanton-kina-1800-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -465,8 +460,8 @@
     "brand": null
    },
    {
-    "title": "avakian tzarina armbandsur 15 x 16 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1741579-avakian-tzarina-armbandsur-15-x-16-mm",
+    "title": "varmetallrik vapentallrik ur the carnatic service chamberlains england ca 1820",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1725684-varmetallrik-vapentallrik-ur-the-carnatic-service-chamberlains-england-ca-1820",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -474,8 +469,8 @@
     "brand": null
    },
    {
-    "title": "movado armbandsur 28 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1717671-movado-armbandsur-28-mm",
+    "title": "tallrikar sex stycken kompaniporslin kina qingdynastin 1700 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1750442-tallrikar-sex-stycken-kompaniporslin-kina-qingdynastin-1700-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -483,17 +478,8 @@
     "brand": null
    },
    {
-    "title": "omega flightmaster kronograf armbandsur 43 x 52 5 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757376-omega-flightmaster-kronograf-armbandsur-43-x-52-5-mm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "omega"
-   },
-   {
-    "title": "must de cartier tank armbandsur 23 x 23 30 5 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762554-must-de-cartier-tank-armbandsur-23-x-23-30-5-mm",
+    "title": "terservis 9 delar kompaniporslin kina qingdynastin jiaqing 1796 1820",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1755002-terservis-9-delar-kompaniporslin-kina-qingdynastin-jiaqing-1796-1820",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -501,8 +487,8 @@
     "brand": null
    },
    {
-    "title": "universal geneve polerouter tiffany co armbandsur 35 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1763963-universal-geneve-polerouter-tiffany-co-armbandsur-35-mm",
+    "title": "varmetallrik porslin qingdynastin kanton 1800 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711691-varmetallrik-porslin-qingdynastin-kanton-1800-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -510,8 +496,26 @@
     "brand": null
    },
    {
-    "title": "oris floating chapter ring armbandsur 30 5 38 5 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1761769-oris-floating-chapter-ring-armbandsur-30-5-38-5-mm",
+    "title": "varmetallrik porslin qingdynastin jiaqing 1796 1820",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711695-varmetallrik-porslin-qingdynastin-jiaqing-1796-1820",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "varmetallrik kina blavit qing",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1725462-varmetallrik-kina-blavit-qing",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "varmetallrik porslin qingdynastin jiaqing 1796 1820",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711693-varmetallrik-porslin-qingdynastin-jiaqing-1796-1820",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -519,14 +523,123 @@
     "brand": null
    }
   ],
+  "antik-design": [
+   {
+    "title": "oidentifierad konstnar lard man med pojkar i landskap omkring 1900",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1746547-oidentifierad-konstnar-lard-man-med-pojkar-i-landskap-omkring-1900",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "oidentifierad konstnar figurer i bergslandskap kina omkring 1900",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1748246-oidentifierad-konstnar-figurer-i-bergslandskap-kina-omkring-1900",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "oidentifierad konstnar lard man invid trad i landskap kina 1900 tal efter aldre mastare",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1748251-oidentifierad-konstnar-lard-man-invid-trad-i-landskap-kina-1900-tal-efter-aldre-mastare",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "bordslampa porslin kina tidigt 1900 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1750895-bordslampa-porslin-kina-tidigt-1900-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   }
+  ],
+  "friluft": [],
+  "damklader": [],
+  "herrklader": [],
+  "barnklader": [],
+  "vaskor": [],
+  "skor": [],
+  "smycken": [],
   "parfym": [],
-  "hem": [],
+  "hem": [
+   {
+    "title": "matta vojlok baotou kina ca 138 x 60 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740569-matta-vojlok-baotou-kina-ca-138-x-60-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta tibet ca 185 x 125 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740596-matta-tibet-ca-185-x-125-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta baotou kina ca 122 x 62 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740579-matta-baotou-kina-ca-122-x-62-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta old tibet ca 166 x 93 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1574886-matta-old-tibet-ca-166-x-93-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta baotou tibet ca 162 x 80 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740568-matta-baotou-tibet-ca-162-x-80-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta baotou kina ca 123 x 66 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740580-matta-baotou-kina-ca-123-x-66-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta antik baoutou kina ca 127 x 66 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1624345-matta-antik-baoutou-kina-ca-127-x-66-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   }
+  ],
   "elektronik-foto": [],
   "samlarobjekt": [],
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 64,
-  "categories": 1
+  "observations": 25,
+  "categories": 3
  }
 }
