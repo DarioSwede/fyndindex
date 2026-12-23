@@ -1,28 +1,34 @@
 {
  "version": 1,
- "collectedAt": "2026-12-22T12:38:49.262Z",
+ "collectedAt": "2026-12-23T12:16:18.732Z",
  "markets": [
   "SE"
  ],
  "categories": [
   {
    "categoryId": "glas",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 3,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 3,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
   },
   {
    "categoryId": "porslin",
-   "supply": 14,
+   "supply": 6,
    "heat": 0,
    "bidRate": 0,
    "weightedBidRate": 0,
@@ -33,17 +39,17 @@
    "sources": [
     {
      "source": "bukowskis",
-     "supply": 14,
+     "supply": 6,
      "withBids": 0
     }
    ],
-   "heatDelta": null,
+   "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -0.5714285714285714
   },
   {
    "categoryId": "antik-design",
-   "supply": 4,
+   "supply": 51,
    "heat": 0,
    "bidRate": 0,
    "weightedBidRate": 0,
@@ -54,13 +60,13 @@
    "sources": [
     {
      "source": "bukowskis",
-     "supply": 4,
+     "supply": 51,
      "withBids": 0
     }
    ],
-   "heatDelta": null,
+   "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": 11.75
   },
   {
    "categoryId": "friluft",
@@ -165,7 +171,7 @@
    "sources": [],
    "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": -1
+   "supplyDelta": null
   },
   {
    "categoryId": "parfym",
@@ -184,7 +190,7 @@
   },
   {
    "categoryId": "hem",
-   "supply": 7,
+   "supply": 2,
    "heat": 0,
    "bidRate": 0,
    "weightedBidRate": 0,
@@ -195,13 +201,13 @@
    "sources": [
     {
      "source": "bukowskis",
-     "supply": 7,
+     "supply": 2,
      "withBids": 0
     }
    ],
-   "heatDelta": null,
+   "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": -0.7142857142857143
   },
   {
    "categoryId": "elektronik-foto",
@@ -391,7 +397,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44064
+   "ms": 44208
   },
   {
    "id": "myrorna",
@@ -399,24 +405,52 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1355
+   "ms": 1261
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 25,
+   "collected": 62,
    "failed": 0,
-   "ms": 2085
+   "ms": 2200
   }
  ],
  "searchSignals": {},
  "samples": {
-  "glas": [],
+  "glas": [
+   {
+    "title": "konstglas modell 3523 signerad tapio wirkkala iittala 58",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1762514-konstglas-modell-3523-signerad-tapio-wirkkala-iittala-58",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   },
+   {
+    "title": "peter kuchinke skulptur samt carlos pebaque flaska gullaskruf 1990 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1762398-peter-kuchinke-skulptur-samt-carlos-pebaque-flaska-gullaskruf-1990-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "skruf"
+   },
+   {
+    "title": "timo sarpaneva skalar 4 st pantareuna signerade timo sarpaneva iittala 56",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1754178-timo-sarpaneva-skalar-4-st-pantareuna-signerade-timo-sarpaneva-iittala-56",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   }
+  ],
   "porslin": [
    {
-    "title": "kaffeservis silver 3 delar tarachund parsram bombay indien 1900 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1752299-kaffeservis-silver-3-delar-tarachund-parsram-bombay-indien-1900-tal",
+    "title": "otto lendecke figurin kpm berlin for wiener werkstette",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1760001-otto-lendecke-figurin-kpm-berlin-for-wiener-werkstette",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -424,8 +458,26 @@
     "brand": null
    },
    {
-    "title": "rokelsekar stengods s k sang de boeuf sen qingdynasti 1900 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1736613-rokelsekar-stengods-s-k-sang-de-boeuf-sen-qingdynasti-1900-tal",
+    "title": "britt louise sundell golvvas gustavsberg studio",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763353-britt-louise-sundell-golvvas-gustavsberg-studio",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "stig lindberg figurin springare gustavsberg studio",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761682-stig-lindberg-figurin-springare-gustavsberg-studio",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "oiva toikka glasfigurin jordgubb signerad o toikka nuutajarvi",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763364-oiva-toikka-glasfigurin-jordgubb-signerad-o-toikka-nuutajarvi",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -433,100 +485,28 @@
     "brand": null
    },
    {
-    "title": "varmetallrik porslin qingdynastin jiaqing 1796 1820",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711696-varmetallrik-porslin-qingdynastin-jiaqing-1796-1820",
+    "title": "marie louise ekman tallrikar 4 st benporslin gustavsberg limited edition 22 200",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1762708-marie-louise-ekman-tallrikar-4-st-benporslin-gustavsberg-limited-edition-22-200",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
     "imageUrl": null,
-    "brand": null
+    "brand": "gustavsberg"
    },
    {
-    "title": "vametallrik porslin qingdynastin jaiqing 1796 1820",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711692-vametallrik-porslin-qingdynastin-jaiqing-1796-1820",
+    "title": "carl arne breger vattenkannor ett par gustavsberg 1900 talets andra halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1749793-carl-arne-breger-vattenkannor-ett-par-gustavsberg-1900-talets-andra-halft",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
     "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "varmetallrik kanton kina 1800 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1723073-varmetallrik-kanton-kina-1800-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "varmetallrik vapentallrik ur the carnatic service chamberlains england ca 1820",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1725684-varmetallrik-vapentallrik-ur-the-carnatic-service-chamberlains-england-ca-1820",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "tallrikar sex stycken kompaniporslin kina qingdynastin 1700 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1750442-tallrikar-sex-stycken-kompaniporslin-kina-qingdynastin-1700-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "terservis 9 delar kompaniporslin kina qingdynastin jiaqing 1796 1820",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1755002-terservis-9-delar-kompaniporslin-kina-qingdynastin-jiaqing-1796-1820",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "varmetallrik porslin qingdynastin kanton 1800 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711691-varmetallrik-porslin-qingdynastin-kanton-1800-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "varmetallrik porslin qingdynastin jiaqing 1796 1820",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711695-varmetallrik-porslin-qingdynastin-jiaqing-1796-1820",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "varmetallrik kina blavit qing",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1725462-varmetallrik-kina-blavit-qing",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "varmetallrik porslin qingdynastin jiaqing 1796 1820",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1711693-varmetallrik-porslin-qingdynastin-jiaqing-1796-1820",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
+    "brand": "gustavsberg"
    }
   ],
   "antik-design": [
    {
-    "title": "oidentifierad konstnar lard man med pojkar i landskap omkring 1900",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1746547-oidentifierad-konstnar-lard-man-med-pojkar-i-landskap-omkring-1900",
+    "title": "arne jacobsen stolar 5 st oxford fritz hansen 1998",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761440-arne-jacobsen-stolar-5-st-oxford-fritz-hansen-1998",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -534,8 +514,8 @@
     "brand": null
    },
    {
-    "title": "oidentifierad konstnar figurer i bergslandskap kina omkring 1900",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1748246-oidentifierad-konstnar-figurer-i-bergslandskap-kina-omkring-1900",
+    "title": "marcel wanders taklampa zeppelin flos italien",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1760172-marcel-wanders-taklampa-zeppelin-flos-italien",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -543,8 +523,8 @@
     "brand": null
    },
    {
-    "title": "oidentifierad konstnar lard man invid trad i landskap kina 1900 tal efter aldre mastare",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1748251-oidentifierad-konstnar-lard-man-invid-trad-i-landskap-kina-1900-tal-efter-aldre-mastare",
+    "title": "johan hellstrom stol j 1989",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1760480-johan-hellstrom-stol-j-1989",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -552,8 +532,80 @@
     "brand": null
    },
    {
-    "title": "bordslampa porslin kina tidigt 1900 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1750895-bordslampa-porslin-kina-tidigt-1900-tal",
+    "title": "arne jacobsen stol oxford chair fritz hansen danmark 2003",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761595-arne-jacobsen-stol-oxford-chair-fritz-hansen-danmark-2003",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "alberto meda paolo rizzatto taklampa titania luceplan italien efter 1989",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1762998-alberto-meda-paolo-rizzatto-taklampa-titania-luceplan-italien-efter-1989",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "pirkko stenros byraer 3 st och bordsskivor 2 st muurame 1900 talets slut",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761050-pirkko-stenros-byraer-3-st-och-bordsskivor-2-st-muurame-1900-talets-slut",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "stolar ett par erkki huttunens arkitektbyra sent 1940 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761397-stolar-ett-par-erkki-huttunens-arkitektbyra-sent-1940-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "charles ray eames fatolj plywood group lcw vitra 2015",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761789-charles-ray-eames-fatolj-plywood-group-lcw-vitra-2015",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "folke ohlsson fatoljer ett par usa 75 dux",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761594-folke-ohlsson-fatoljer-ett-par-usa-75-dux",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "johan hellstrom soffbord knut props",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763693-johan-hellstrom-soffbord-knut-props",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matteo grassi stolar 2 2 italien 1900 talets senare del",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761226-matteo-grassi-stolar-2-2-italien-1900-talets-senare-del",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "charles ray eames kontorsstol modell ea 117 aluminium chair vitra",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761783-charles-ray-eames-kontorsstol-modell-ea-117-aluminium-chair-vitra",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -571,8 +623,8 @@
   "parfym": [],
   "hem": [
    {
-    "title": "matta vojlok baotou kina ca 138 x 60 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740569-matta-vojlok-baotou-kina-ca-138-x-60-cm",
+    "title": "matta troligtvis finland 1900 talets slut circa 163 x 118 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763366-matta-troligtvis-finland-1900-talets-slut-circa-163-x-118-cm",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -580,53 +632,8 @@
     "brand": null
    },
    {
-    "title": "matta tibet ca 185 x 125 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740596-matta-tibet-ca-185-x-125-cm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "matta baotou kina ca 122 x 62 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740579-matta-baotou-kina-ca-122-x-62-cm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "matta old tibet ca 166 x 93 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1574886-matta-old-tibet-ca-166-x-93-cm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "matta baotou tibet ca 162 x 80 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740568-matta-baotou-tibet-ca-162-x-80-cm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "matta baotou kina ca 123 x 66 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1740580-matta-baotou-kina-ca-123-x-66-cm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "matta antik baoutou kina ca 127 x 66 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/F906/lots/1624345-matta-antik-baoutou-kina-ca-127-x-66-cm",
+    "title": "matta troligtvis finland 1900 talets slut circa 180 5 x 112 5 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763365-matta-troligtvis-finland-1900-talets-slut-circa-180-5-x-112-5-cm",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -639,7 +646,7 @@
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 25,
-  "categories": 3
+  "observations": 62,
+  "categories": 4
  }
 }
