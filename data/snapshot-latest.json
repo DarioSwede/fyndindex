@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collectedAt": "2026-12-23T12:16:18.732Z",
+ "collectedAt": "2026-12-24T12:24:10.311Z",
  "markets": [
   "SE"
  ],
@@ -22,9 +22,9 @@
      "withBids": 0
     }
    ],
-   "heatDelta": null,
+   "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": null
+   "supplyDelta": 0
   },
   {
    "categoryId": "porslin",
@@ -45,7 +45,7 @@
    ],
    "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": -0.5714285714285714
+   "supplyDelta": 0
   },
   {
    "categoryId": "antik-design",
@@ -66,7 +66,7 @@
    ],
    "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": 11.75
+   "supplyDelta": 0
   },
   {
    "categoryId": "friluft",
@@ -207,7 +207,7 @@
    ],
    "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": -0.7142857142857143
+   "supplyDelta": 0
   },
   {
    "categoryId": "elektronik-foto",
@@ -397,7 +397,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44208
+   "ms": 43984
   },
   {
    "id": "myrorna",
@@ -405,7 +405,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1261
+   "ms": 1392
   },
   {
    "id": "bukowskis",
@@ -413,7 +413,7 @@
    "market": "SE",
    "collected": 62,
    "failed": 0,
-   "ms": 2200
+   "ms": 2115
   }
  ],
  "searchSignals": {},
