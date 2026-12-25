@@ -1,72 +1,54 @@
 {
  "version": 1,
- "collectedAt": "2026-12-24T12:24:10.311Z",
+ "collectedAt": "2026-12-25T12:09:46.197Z",
  "markets": [
   "SE"
  ],
  "categories": [
   {
    "categoryId": "glas",
-   "supply": 3,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 3,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": 0,
+   "sources": [],
+   "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": 0
+   "supplyDelta": -1
   },
   {
    "categoryId": "porslin",
-   "supply": 6,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 6,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": 0,
+   "sources": [],
+   "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": 0
+   "supplyDelta": -1
   },
   {
    "categoryId": "antik-design",
-   "supply": 51,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 51,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": 0,
+   "sources": [],
+   "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": 0
+   "supplyDelta": -1
   },
   {
    "categoryId": "friluft",
@@ -160,15 +142,21 @@
   },
   {
    "categoryId": "smycken",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 64,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 64,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -190,24 +178,18 @@
   },
   {
    "categoryId": "hem",
-   "supply": 2,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 2,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": 0,
+   "sources": [],
+   "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": 0
+   "supplyDelta": -1
   },
   {
    "categoryId": "elektronik-foto",
@@ -397,7 +379,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 43984
+   "ms": 43951
   },
   {
    "id": "myrorna",
@@ -405,226 +387,41 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1392
+   "ms": 1432
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 62,
+   "collected": 64,
    "failed": 0,
-   "ms": 2115
+   "ms": 1936
   }
  ],
  "searchSignals": {},
  "samples": {
-  "glas": [
-   {
-    "title": "konstglas modell 3523 signerad tapio wirkkala iittala 58",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1762514-konstglas-modell-3523-signerad-tapio-wirkkala-iittala-58",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "iittala"
-   },
-   {
-    "title": "peter kuchinke skulptur samt carlos pebaque flaska gullaskruf 1990 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1762398-peter-kuchinke-skulptur-samt-carlos-pebaque-flaska-gullaskruf-1990-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "skruf"
-   },
-   {
-    "title": "timo sarpaneva skalar 4 st pantareuna signerade timo sarpaneva iittala 56",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1754178-timo-sarpaneva-skalar-4-st-pantareuna-signerade-timo-sarpaneva-iittala-56",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "iittala"
-   }
-  ],
-  "porslin": [
-   {
-    "title": "otto lendecke figurin kpm berlin for wiener werkstette",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1760001-otto-lendecke-figurin-kpm-berlin-for-wiener-werkstette",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "britt louise sundell golvvas gustavsberg studio",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763353-britt-louise-sundell-golvvas-gustavsberg-studio",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "gustavsberg"
-   },
-   {
-    "title": "stig lindberg figurin springare gustavsberg studio",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761682-stig-lindberg-figurin-springare-gustavsberg-studio",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "gustavsberg"
-   },
-   {
-    "title": "oiva toikka glasfigurin jordgubb signerad o toikka nuutajarvi",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763364-oiva-toikka-glasfigurin-jordgubb-signerad-o-toikka-nuutajarvi",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "marie louise ekman tallrikar 4 st benporslin gustavsberg limited edition 22 200",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1762708-marie-louise-ekman-tallrikar-4-st-benporslin-gustavsberg-limited-edition-22-200",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "gustavsberg"
-   },
-   {
-    "title": "carl arne breger vattenkannor ett par gustavsberg 1900 talets andra halft",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1749793-carl-arne-breger-vattenkannor-ett-par-gustavsberg-1900-talets-andra-halft",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "gustavsberg"
-   }
-  ],
-  "antik-design": [
-   {
-    "title": "arne jacobsen stolar 5 st oxford fritz hansen 1998",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761440-arne-jacobsen-stolar-5-st-oxford-fritz-hansen-1998",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "marcel wanders taklampa zeppelin flos italien",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1760172-marcel-wanders-taklampa-zeppelin-flos-italien",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "johan hellstrom stol j 1989",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1760480-johan-hellstrom-stol-j-1989",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "arne jacobsen stol oxford chair fritz hansen danmark 2003",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761595-arne-jacobsen-stol-oxford-chair-fritz-hansen-danmark-2003",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "alberto meda paolo rizzatto taklampa titania luceplan italien efter 1989",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1762998-alberto-meda-paolo-rizzatto-taklampa-titania-luceplan-italien-efter-1989",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "pirkko stenros byraer 3 st och bordsskivor 2 st muurame 1900 talets slut",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761050-pirkko-stenros-byraer-3-st-och-bordsskivor-2-st-muurame-1900-talets-slut",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "stolar ett par erkki huttunens arkitektbyra sent 1940 tal",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761397-stolar-ett-par-erkki-huttunens-arkitektbyra-sent-1940-tal",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "charles ray eames fatolj plywood group lcw vitra 2015",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761789-charles-ray-eames-fatolj-plywood-group-lcw-vitra-2015",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "folke ohlsson fatoljer ett par usa 75 dux",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761594-folke-ohlsson-fatoljer-ett-par-usa-75-dux",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "johan hellstrom soffbord knut props",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763693-johan-hellstrom-soffbord-knut-props",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "matteo grassi stolar 2 2 italien 1900 talets senare del",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761226-matteo-grassi-stolar-2-2-italien-1900-talets-senare-del",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   },
-   {
-    "title": "charles ray eames kontorsstol modell ea 117 aluminium chair vitra",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1761783-charles-ray-eames-kontorsstol-modell-ea-117-aluminium-chair-vitra",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": null
-   }
-  ],
+  "glas": [],
+  "porslin": [],
+  "antik-design": [],
   "friluft": [],
   "damklader": [],
   "herrklader": [],
   "barnklader": [],
   "vaskor": [],
   "skor": [],
-  "smycken": [],
-  "parfym": [],
-  "hem": [
+  "smycken": [
    {
-    "title": "matta troligtvis finland 1900 talets slut circa 163 x 118 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763366-matta-troligtvis-finland-1900-talets-slut-circa-163-x-118-cm",
+    "title": "seiko age of discovery world timer armbandsur 39 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757499-seiko-age-of-discovery-world-timer-armbandsur-39-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "seiko"
+   },
+   {
+    "title": "breitling chronomat kronograf armbandsur 40 5 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1751926-breitling-chronomat-kronograf-armbandsur-40-5-mm",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -632,8 +429,89 @@
     "brand": null
    },
    {
-    "title": "matta troligtvis finland 1900 talets slut circa 180 5 x 112 5 cm",
-    "url": "https://www.bukowskis.com/sv/auctions/E1391/lots/1763365-matta-troligtvis-finland-1900-talets-slut-circa-180-5-x-112-5-cm",
+    "title": "vacheron constantin geneve fickur 54 mm savonett",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762807-vacheron-constantin-geneve-fickur-54-mm-savonett",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "breitling bentley barnato 42 armbandsur kronograf 42 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1764042-breitling-bentley-barnato-42-armbandsur-kronograf-42-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "fickur savonett kedja i double 14k guld 52 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757598-fickur-savonett-kedja-i-double-14k-guld-52-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "cartier santos ronde armbandsur 25 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757875-cartier-santos-ronde-armbandsur-25-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "avakian tzarina armbandsur 15 x 16 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1741579-avakian-tzarina-armbandsur-15-x-16-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "movado armbandsur 28 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1717671-movado-armbandsur-28-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "omega flightmaster kronograf armbandsur 43 x 52 5 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757376-omega-flightmaster-kronograf-armbandsur-43-x-52-5-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "omega"
+   },
+   {
+    "title": "must de cartier tank armbandsur 23 x 23 30 5 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762554-must-de-cartier-tank-armbandsur-23-x-23-30-5-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "universal geneve polerouter tiffany co armbandsur 35 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1763963-universal-geneve-polerouter-tiffany-co-armbandsur-35-mm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "oris floating chapter ring armbandsur 30 5 38 5 mm",
+    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1761769-oris-floating-chapter-ring-armbandsur-30-5-38-5-mm",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -641,12 +519,14 @@
     "brand": null
    }
   ],
+  "parfym": [],
+  "hem": [],
   "elektronik-foto": [],
   "samlarobjekt": [],
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 62,
-  "categories": 4
+  "observations": 64,
+  "categories": 1
  }
 }
