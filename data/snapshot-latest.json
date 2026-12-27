@@ -1,51 +1,69 @@
 {
  "version": 1,
- "collectedAt": "2026-12-26T11:39:18.349Z",
+ "collectedAt": "2026-12-27T11:46:02.884Z",
  "markets": [
   "SE"
  ],
  "categories": [
   {
    "categoryId": "glas",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 4,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 4,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
   },
   {
    "categoryId": "porslin",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 4,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 4,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
   },
   {
    "categoryId": "antik-design",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 27,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 27,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -142,24 +160,18 @@
   },
   {
    "categoryId": "smycken",
-   "supply": 64,
-   "heat": 0,
-   "bidRate": 0,
-   "weightedBidRate": 0,
+   "supply": 0,
+   "heat": null,
+   "bidRate": null,
+   "weightedBidRate": null,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [
-    {
-     "source": "bukowskis",
-     "supply": 64,
-     "withBids": 0
-    }
-   ],
-   "heatDelta": 0,
+   "sources": [],
+   "heatDelta": null,
    "priceDelta": null,
-   "supplyDelta": 0
+   "supplyDelta": -1
   },
   {
    "categoryId": "parfym",
@@ -178,15 +190,21 @@
   },
   {
    "categoryId": "hem",
-   "supply": 0,
-   "heat": null,
-   "bidRate": null,
-   "weightedBidRate": null,
+   "supply": 11,
+   "heat": 0,
+   "bidRate": 0,
+   "weightedBidRate": 0,
    "priceMedian": null,
    "priceP10": null,
    "priceP90": null,
    "searchInterest": null,
-   "sources": [],
+   "sources": [
+    {
+     "source": "bukowskis",
+     "supply": 11,
+     "withBids": 0
+    }
+   ],
    "heatDelta": null,
    "priceDelta": null,
    "supplyDelta": null
@@ -379,7 +397,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 43941
+   "ms": 44064
   },
   {
    "id": "myrorna",
@@ -387,41 +405,32 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1366
+   "ms": 1273
   },
   {
    "id": "bukowskis",
    "label": "Bukowskis",
    "market": "SE",
-   "collected": 64,
+   "collected": 46,
    "failed": 0,
-   "ms": 1963
+   "ms": 2009
   }
  ],
  "searchSignals": {},
  "samples": {
-  "glas": [],
-  "porslin": [],
-  "antik-design": [],
-  "friluft": [],
-  "damklader": [],
-  "herrklader": [],
-  "barnklader": [],
-  "vaskor": [],
-  "skor": [],
-  "smycken": [
+  "glas": [
    {
-    "title": "seiko age of discovery world timer armbandsur 39 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757499-seiko-age-of-discovery-world-timer-armbandsur-39-mm",
+    "title": "michael bang bordslampa asymmetrisk holmegaard danmark 1970 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1764849-michael-bang-bordslampa-asymmetrisk-holmegaard-danmark-1970-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
     "imageUrl": null,
-    "brand": "seiko"
+    "brand": "holmegaard"
    },
    {
-    "title": "breitling chronomat kronograf armbandsur 40 5 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1751926-breitling-chronomat-kronograf-armbandsur-40-5-mm",
+    "title": "eva englund vas glas unik",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762927-eva-englund-vas-glas-unik",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -429,8 +438,28 @@
     "brand": null
    },
    {
-    "title": "vacheron constantin geneve fickur 54 mm savonett",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762807-vacheron-constantin-geneve-fickur-54-mm-savonett",
+    "title": "tapio wirkkala fat lehti blad iittala finland",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1756889-tapio-wirkkala-fat-lehti-blad-iittala-finland",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "iittala"
+   },
+   {
+    "title": "edward hald vas slipgraal orrefors",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1760117-edward-hald-vas-slipgraal-orrefors",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "orrefors"
+   }
+  ],
+  "porslin": [
+   {
+    "title": "eva staehr nielsen kanna saxbo modell 64 stengods",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1761147-eva-staehr-nielsen-kanna-saxbo-modell-64-stengods",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -438,8 +467,37 @@
     "brand": null
    },
    {
-    "title": "breitling bentley barnato 42 armbandsur kronograf 42 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1764042-breitling-bentley-barnato-42-armbandsur-kronograf-42-mm",
+    "title": "lisa larson figurin kungsorn ur serien utrotningshotade djur gustavsberg",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1761683-lisa-larson-figurin-kungsorn-ur-serien-utrotningshotade-djur-gustavsberg",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "josef ekberg balskalar 2 st lusterglasyr gustavsberg",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1759859-josef-ekberg-balskalar-2-st-lusterglasyr-gustavsberg",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   },
+   {
+    "title": "skulptur eko parian gustavsberg 1902 efter august albert theodor herzig 1846 1919",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1759856-skulptur-eko-parian-gustavsberg-1902-efter-august-albert-theodor-herzig-1846-1919",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "gustavsberg"
+   }
+  ],
+  "antik-design": [
+   {
+    "title": "gunilla allard fatolj cinema lammhults",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1761870-gunilla-allard-fatolj-cinema-lammhults",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -447,8 +505,8 @@
     "brand": null
    },
    {
-    "title": "fickur savonett kedja i double 14k guld 52 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757598-fickur-savonett-kedja-i-double-14k-guld-52-mm",
+    "title": "bordslampa gnosjo konstsmide 1950 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762999-bordslampa-gnosjo-konstsmide-1950-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -456,8 +514,8 @@
     "brand": null
    },
    {
-    "title": "cartier santos ronde armbandsur 25 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757875-cartier-santos-ronde-armbandsur-25-mm",
+    "title": "kladskap jugend 1900 talets borjan",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1764847-kladskap-jugend-1900-talets-borjan",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -465,8 +523,8 @@
     "brand": null
    },
    {
-    "title": "avakian tzarina armbandsur 15 x 16 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1741579-avakian-tzarina-armbandsur-15-x-16-mm",
+    "title": "axel einar hjorth stol typenko nordiska kompaniet 1933",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1763429-axel-einar-hjorth-stol-typenko-nordiska-kompaniet-1933",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -474,8 +532,8 @@
     "brand": null
    },
    {
-    "title": "movado armbandsur 28 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1717671-movado-armbandsur-28-mm",
+    "title": "taklampa funkis 1930 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762996-taklampa-funkis-1930-tal",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -483,17 +541,8 @@
     "brand": null
    },
    {
-    "title": "omega flightmaster kronograf armbandsur 43 x 52 5 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1757376-omega-flightmaster-kronograf-armbandsur-43-x-52-5-mm",
-    "priceSek": null,
-    "bids": 0,
-    "source": "bukowskis",
-    "imageUrl": null,
-    "brand": "omega"
-   },
-   {
-    "title": "must de cartier tank armbandsur 23 x 23 30 5 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1762554-must-de-cartier-tank-armbandsur-23-x-23-30-5-mm",
+    "title": "fatolj bart easy chair moooi",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762438-fatolj-bart-easy-chair-moooi",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -501,8 +550,8 @@
     "brand": null
    },
    {
-    "title": "universal geneve polerouter tiffany co armbandsur 35 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1763963-universal-geneve-polerouter-tiffany-co-armbandsur-35-mm",
+    "title": "fatolj 1900 talets mitt",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1765230-fatolj-1900-talets-mitt",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -510,8 +559,44 @@
     "brand": null
    },
    {
-    "title": "oris floating chapter ring armbandsur 30 5 38 5 mm",
-    "url": "https://www.bukowskis.com/sv/auctions/F803/lots/1761769-oris-floating-chapter-ring-armbandsur-30-5-38-5-mm",
+    "title": "nils fougstedt spegel fougstedt tenn stockholm 1920 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762105-nils-fougstedt-spegel-fougstedt-tenn-stockholm-1920-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "spegel art deco 1920 30 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762468-spegel-art-deco-1920-30-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "spegel art deco stil 1900 talets forsta halft",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762467-spegel-art-deco-stil-1900-talets-forsta-halft",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "fatolj bart easy chair moooi",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762437-fatolj-bart-easy-chair-moooi",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "skrivbord empirestil 1900 talets borjan",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1759850-skrivbord-empirestil-1900-talets-borjan",
     "priceSek": null,
     "bids": 0,
     "source": "bukowskis",
@@ -519,14 +604,121 @@
     "brand": null
    }
   ],
+  "friluft": [],
+  "damklader": [],
+  "herrklader": [],
+  "barnklader": [],
+  "vaskor": [],
+  "skor": [],
+  "smycken": [],
   "parfym": [],
-  "hem": [],
+  "hem": [
+   {
+    "title": "matta keshan ca 300 x 200 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1762887-matta-keshan-ca-300-x-200-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta goose eye icon kasthall ca 238 x 94 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1763973-matta-goose-eye-icon-kasthall-ca-238-x-94-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta saruk mir 320 x 212 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1763589-matta-saruk-mir-320-x-212-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "robert dudley best vagglampa bestlite bl7 gubi",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1764446-robert-dudley-best-vagglampa-bestlite-bl7-gubi",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta viss ca 430 x 210 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1760900-matta-viss-ca-430-x-210-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta sarouk mir ca 420 x 325 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1760898-matta-sarouk-mir-ca-420-x-325-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta antik kirman lavar ca 420 x 300 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1760631-matta-antik-kirman-lavar-ca-420-x-300-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta antik peking norra kina 1920 tal 380 x 440 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1761705-matta-antik-peking-norra-kina-1920-tal-380-x-440-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "matta heriz ca 340 x 245 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1758826-matta-heriz-ca-340-x-245-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   },
+   {
+    "title": "skultuna messingsbruk ljuskrona modell 205 sent 1900 tal",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1759548-skultuna-messingsbruk-ljuskrona-modell-205-sent-1900-tal",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": "skultuna"
+   },
+   {
+    "title": "matta tabris ca 300 x 200 cm",
+    "url": "https://www.bukowskis.com/sv/auctions/E1420/lots/1760899-matta-tabris-ca-300-x-200-cm",
+    "priceSek": null,
+    "bids": 0,
+    "source": "bukowskis",
+    "imageUrl": null,
+    "brand": null
+   }
+  ],
   "elektronik-foto": [],
   "samlarobjekt": [],
   "bocker-film-spel": []
  },
  "counts": {
-  "observations": 64,
-  "categories": 1
+  "observations": 46,
+  "categories": 4
  }
 }
