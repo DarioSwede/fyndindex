@@ -1,6 +1,6 @@
 {
  "version": 1,
- "collectedAt": "2026-12-28T14:11:21.114Z",
+ "collectedAt": "2026-12-29T13:29:27.867Z",
  "markets": [
   "SE"
  ],
@@ -207,7 +207,7 @@
    ],
    "heatDelta": 0,
    "priceDelta": null,
-   "supplyDelta": -0.09090909090909091
+   "supplyDelta": 0
   },
   {
    "categoryId": "elektronik-foto",
@@ -397,7 +397,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 44034
+   "ms": 43973
   },
   {
    "id": "myrorna",
@@ -405,7 +405,7 @@
    "market": "SE",
    "collected": 0,
    "failed": 0,
-   "ms": 1356
+   "ms": 1381
   },
   {
    "id": "bukowskis",
@@ -413,7 +413,7 @@
    "market": "SE",
    "collected": 45,
    "failed": 0,
-   "ms": 2220
+   "ms": 2001
   }
  ],
  "searchSignals": {},
